@@ -1,0 +1,5 @@
+dataset,components,nets,initial_hpwl,legalized_hpwl,final_hpwl,improvement_pct,valid,violations,runtime_sec
+small-1,57,85,2625.00,1716.50,1394.50,46.88,True,0,54.20
+small-2,43,82,2712.50,1099.50,862.00,68.22,True,0,28.10
+small-3,41,49,1781.00,895.00,764.00,57.10,True,0,24.21
+small-4,46,26,1039.50,1154.00,822.50,20.88,True,0,26.32
